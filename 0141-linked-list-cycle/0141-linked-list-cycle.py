@@ -8,11 +8,23 @@ class Solution:
     def hasCycle(self, head: Optional[ListNode]) -> bool:
         if not head or not head.next:
             return False
-        curr = head
-        visited = set()
-        while curr:
-            if curr in visited:
+
+        fast = head
+        slow = head
+
+        while fast and fast.next:
+            fast = fast.next.next
+            slow = slow.next
+        
+            if fast == slow:
                 return True
-            visited.add(curr)
-            curr = curr.next
         return False
+
+        # curr = head
+        # visited = set()
+        # while curr:
+        #     if curr in visited:
+        #         return True
+        #     visited.add(curr)
+        #     curr = curr.next
+        # return False
