@@ -8,20 +8,54 @@ class Solution:
         """
         Do not return anything, modify head in-place instead.
         """
-        first = head
+        fast = head
+        slow = head
+        while fast and fast.next:
+            fast = fast.next.next
+            slow = slow.next
         
-        while first and first.next and first.next.next:
-            last = first
-            while last.next:
-                prev = last
-                last = last.next
-            
-            nxt = first.next
-            first.next = last
-            last.next = nxt
-            prev.next = None
+        second = slow.next
+        slow.next = None
 
-            first = nxt
-            nxt = first.next
+        prev = None
+        curr = second
+        while curr:
+            nxt = curr.next
+            curr.next = prev
+            prev = curr
+            curr = nxt
         
+        first = head
+        second = prev
+        while second:
+            temp1 = first.next
+            temp2 = second.next
+
+            first.next = second
+            second.next = temp1
+
+            first = temp1
+            second = temp2
+
+
         return head
+            
+
+
+        # first = head
+        
+        # while first and first.next and first.next.next:
+        #     last = first
+        #     while last.next:
+        #         prev = last
+        #         last = last.next
+            
+        #     nxt = first.next
+        #     first.next = last
+        #     last.next = nxt
+        #     prev.next = None
+
+        #     first = nxt
+        #     nxt = first.next
+        
+        # return head
