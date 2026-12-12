@@ -1,6 +1,6 @@
 class Solution:
     def merge(self, intervals: list[list[int]]) -> list[list[int]]:
-        intervals.sort()
+        intervals.sort(key=lambda x: x[0])
         ans = [intervals[0]]
 
         for start, end in intervals[1:]:
