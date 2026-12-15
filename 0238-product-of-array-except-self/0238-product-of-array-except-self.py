@@ -1,21 +1,24 @@
 class Solution:
     def productExceptSelf(self, nums: list[int]) -> list[int]:
-        n = len(nums) # 4
-        prefix = [1]
-        for i in range(1, n):
-            prefix.append(prefix[i-1]*nums[i-1])
         
-        # print(prefix) # [1, 1, 2, 6]
+        # [1, 2, 3, 4]
+        # [1, 2, 6, 24]
+        # [24, 24, 12, 4]
 
-        suffix = 1
-        for i in range(n-1, 0, -1):
-            suffix *= nums[i]
-            prefix[i-1] = prefix[i-1] * suffix
+        front = [nums[0]]
+        reversed_nums = nums[::-1]
+        back = [reversed_nums[0]]
+        for i in range(1, len(nums)):
+            front.append(front[-1] * nums[i])
+            back.append(back[-1] * reversed_nums[i])
+
+        back = back[::-1]
+
+        ans = [back[1]]
+        for i in range(1, len(nums)-1):
+            ans.append(front[i-1] * back[i+1])
+        ans.append(front[-2])
+
+        return ans
         
-        return prefix
         
-
-# [1, 2, 6, 24]
-# [24, 24, 12, 4]
-
-# [1, 1, 2, 6]
