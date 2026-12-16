@@ -99,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0189-rotate-array](https://github.com/jineoni/leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0258-add-digits](https://github.com/jineoni/leetcode/tree/main/0258-add-digits/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/jineoni/leetcode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
+| [1518-water-bottles](https://github.com/jineoni/leetcode/tree/main/1518-water-bottles/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/jineoni/leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -339,6 +340,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0735-asteroid-collision](https://github.com/jineoni/leetcode/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/jineoni/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0874-walking-robot-simulation](https://github.com/jineoni/leetcode/tree/main/0874-walking-robot-simulation/) | Medium |
+| [1518-water-bottles](https://github.com/jineoni/leetcode/tree/main/1518-water-bottles/) | Easy |
 | [1929-concatenation-of-array](https://github.com/jineoni/leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/jineoni/leetcode/tree/main/2257-count-unguarded-cells-in-the-grid/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/jineoni/leetcode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
