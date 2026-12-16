@@ -1,8 +1,8 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
-        hashmap = {}
-        for i in range(len(nums)):
-            complement = target - nums[i]
-            if complement in hashmap:
-                return [hashmap[complement], i]
-            hashmap[nums[i]] = i
+        h = {}
+        for i, num in enumerate(nums):
+            if target-num in h:
+                return [h[target-num], i]
+            h[num] = i
+        return [-1, -1]
