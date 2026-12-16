@@ -94,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0069-sqrtx](https://github.com/jineoni/leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/jineoni/leetcode/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0189-rotate-array](https://github.com/jineoni/leetcode/tree/main/0189-rotate-array/) | Medium |
+| [0258-add-digits](https://github.com/jineoni/leetcode/tree/main/0258-add-digits/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/jineoni/leetcode/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/jineoni/leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Array
@@ -327,6 +328,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0059-spiral-matrix-ii](https://github.com/jineoni/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
+| [0258-add-digits](https://github.com/jineoni/leetcode/tree/main/0258-add-digits/) | Easy |
 | [0289-game-of-life](https://github.com/jineoni/leetcode/tree/main/0289-game-of-life/) | Medium |
 | [0495-teemo-attacking](https://github.com/jineoni/leetcode/tree/main/0495-teemo-attacking/) | Easy |
 | [0498-diagonal-traverse](https://github.com/jineoni/leetcode/tree/main/0498-diagonal-traverse/) | Medium |
@@ -543,6 +545,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/jineoni/leetcode/tree/main/0258-add-digits/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/jineoni/leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
