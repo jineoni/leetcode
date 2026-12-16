@@ -3,18 +3,14 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
-        # curr = 0
-        # end = len(nums)-1
-        # while curr < end:
-        #     if nums[curr] == 0:
-        #         nums.pop(curr)
-        #         nums.append(0)
-        #         end -= 1
-        #     else:
-        #         curr += 1
-
-        i = 0
-        for j in range(len(nums)):
-            if nums[j] != 0:
-                nums[i], nums[j] = nums[j], nums[i]
-                i += 1
+        pt = 0
+        zero_cnt = 0
+        while pt < len(nums):
+            if nums[pt] == 0:
+                if pt + zero_cnt == len(nums):
+                    return
+                zero_cnt += 1
+                nums.pop(pt)
+                nums.append(0)
+            else:
+                pt += 1
