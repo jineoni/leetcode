@@ -14,8 +14,6 @@ class Solution:
                     return False
             else:
                 stack.append(p)
-        
-        if len(stack) == 0:
-            return True
-        else:
+        if stack:
             return False
+        return True
