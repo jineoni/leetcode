@@ -422,6 +422,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0104-maximum-depth-of-binary-tree](https://github.com/jineoni/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/jineoni/leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/jineoni/leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/jineoni/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/jineoni/leetcode/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0437-path-sum-iii](https://github.com/jineoni/leetcode/tree/main/0437-path-sum-iii/) | Medium |
 | [0841-keys-and-rooms](https://github.com/jineoni/leetcode/tree/main/0841-keys-and-rooms/) | Medium |
@@ -435,6 +436,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0104-maximum-depth-of-binary-tree](https://github.com/jineoni/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/jineoni/leetcode/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/jineoni/leetcode/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/jineoni/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0841-keys-and-rooms](https://github.com/jineoni/leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/jineoni/leetcode/tree/main/0994-rotting-oranges/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/jineoni/leetcode/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
@@ -460,6 +462,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/jineoni/leetcode/tree/main/0207-course-schedule/) | Medium |
 | [0841-keys-and-rooms](https://github.com/jineoni/leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
@@ -563,4 +566,12 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/jineoni/leetcode/tree/main/0146-lru-cache/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/jineoni/leetcode/tree/main/0207-course-schedule/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/jineoni/leetcode/tree/main/0207-course-schedule/) | Medium |
 <!---LeetCode Topics End-->
