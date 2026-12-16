@@ -1,12 +1,12 @@
 class Solution:
     def findMaxConsecutiveOnes(self, nums: list[int]) -> int:
-        i = 0
-        M = []
-        for j in range(len(nums)):
-            if nums[j] == 1:
-                i += 1
+        consecutive = 0
+        cnt = 0
+        for i in range(len(nums)):
+            if nums[i] == 0:
+                consecutive = max(consecutive, cnt)
+                cnt = 0
             else:
-                M.append(i)
-                i = 0
-        M.append(i)
-        return max(M)
+                cnt += 1
+        consecutive = max(consecutive, cnt)
+        return consecutive
