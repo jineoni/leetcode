@@ -1,4 +1,3 @@
 class Solution:
-    def getConcatenation(self, nums: List[int]) -> List[int]:
-        return nums * 2
-        
+    def getConcatenation(self, nums: list[int]) -> list[int]:
+        return nums + nums
