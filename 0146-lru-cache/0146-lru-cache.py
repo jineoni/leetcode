@@ -23,27 +23,25 @@ class LRUCache:
 
         prev.next = nxt
         nxt.prev = prev
-
+    
     def insert(self, node):
-        prev = self.tail.prev
+        node.prev = self.tail.prev
+        self.tail.prev.next = node
 
-        prev.next = node
         node.next = self.tail
         self.tail.prev = node
-        node.prev = prev
 
     def get(self, key: int) -> int:
-        if key not in self.cache.keys():
+        if key not in self.cache:
             return -1
         
         node = self.cache[key]
         self.remove(node)
         self.insert(node)
-
-        return node.value        
+        return node.value
 
     def put(self, key: int, value: int) -> None:
-        if key in self.cache.keys():
+        if key in self.cache:
             self.remove(self.cache[key])
 
         node = Node(key, value)
