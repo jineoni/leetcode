@@ -5,15 +5,18 @@
 #         self.left = left
 #         self.right = right
 
+from collections import deque
+
 class Solution:
-    def searchBST(self, root: Optional[TreeNode], val: int) -> Optional[TreeNode]: 
-        curr = root
-        while curr:
+    def searchBST(self, root: TreeNode | None, val: int) -> TreeNode | None:
+        queue = deque()
+        queue.append(root)
+        while queue:
+            curr = queue.popleft()
             if curr.val == val:
                 return curr
-            elif val < curr.val:
-                curr = curr.left
-            else:
-                curr = curr.right
+            if curr.left:
+                queue.append(curr.left)
+            if curr.right:
+                queue.append(curr.right)
         return None
-            
