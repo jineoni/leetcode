@@ -5,22 +5,18 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def maxDepth(self, root: Optional[TreeNode]) -> int:
+    def maxDepth(self, root: TreeNode | None) -> int:
         if not root:
             return 0
-        
-        stack = []
-        height, maxheight = 1, 1
-
-        stack.append((root, height))
-             
+        stack = [(root, 1)]
+        maxDepth = 1
         while stack:
-            curr, height = stack.pop()
-
+            curr, depth = stack.pop()
             if curr.left:
-                stack.append((curr.left, height+1))
+                stack.append((curr.left, depth + 1))
             if curr.right:
-                stack.append((curr.right, height+1))
-            
-            maxheight = max(maxheight, height)
-        return maxheight
+                stack.append((curr.right, depth + 1))
+            if not curr.left and not curr.right:
+                maxDepth = max(maxDepth, depth)
+        return maxDepth
+        
