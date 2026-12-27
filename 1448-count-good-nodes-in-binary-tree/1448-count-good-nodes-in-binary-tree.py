@@ -6,17 +6,15 @@
 #         self.right = right
 class Solution:
     def goodNodes(self, root: TreeNode) -> int:
+        stack = [(root.val, root)]
         cnt = 0
-        stack = [(root, root.val)] 
-
         while stack:
-            curr, maximum = stack.pop()
-            if curr.val >= maximum:
-                cnt += 1
-
+            maximum, curr = stack.pop()
             if curr.left:
-                stack.append((curr.left, max(curr.left.val, maximum)))
+                stack.append((max(maximum, curr.left.val), curr.left))
             if curr.right:
-                stack.append((curr.right, max(curr.right.val, maximum)))
-            
+                stack.append((max(maximum, curr.right.val), curr.right))
+            if maximum <= curr.val:
+                cnt += 1
         return cnt
+            
