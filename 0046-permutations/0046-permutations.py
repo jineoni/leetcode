@@ -2,16 +2,18 @@ class Solution:
     def permute(self, nums: list[int]) -> list[list[int]]:
         ans = []
 
-        def backtrack(start, permutation):
+        def backtrack(permutation, s):
             if len(permutation) == len(nums):
                 ans.append(permutation[:])
                 return
-            for i in range(start, len(nums)):
-                if nums[i] in set(permutation):
+            for i in range(len(nums)):
+                if nums[i] in s:
                     continue
                 permutation.append(nums[i])
-                backtrack(0, permutation)
+                s.add(nums[i])
+                backtrack(permutation, s)
                 permutation.pop()
+                s.remove(nums[i])
             
-        backtrack(0, [])
+        backtrack([], set())
         return ans
