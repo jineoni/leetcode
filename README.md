@@ -122,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0036-valid-sudoku](https://github.com/jineoni/leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0039-combination-sum](https://github.com/jineoni/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/jineoni/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
+| [0046-permutations](https://github.com/jineoni/leetcode/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/jineoni/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/jineoni/leetcode/tree/main/0056-merge-intervals/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/jineoni/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
@@ -701,6 +702,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/jineoni/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/jineoni/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
+| [0046-permutations](https://github.com/jineoni/leetcode/tree/main/0046-permutations/) | Medium |
 | [0077-combinations](https://github.com/jineoni/leetcode/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/jineoni/leetcode/tree/main/0078-subsets/) | Medium |
 | [0257-binary-tree-paths](https://github.com/jineoni/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
