@@ -55,6 +55,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0038-count-and-say](https://github.com/jineoni/leetcode/tree/main/0038-count-and-say/) | Medium |
 | [0049-group-anagrams](https://github.com/jineoni/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/jineoni/leetcode/tree/main/0058-length-of-last-word/) | Easy |
+| [0079-word-search](https://github.com/jineoni/leetcode/tree/main/0079-word-search/) | Medium |
 | [0125-valid-palindrome](https://github.com/jineoni/leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/jineoni/leetcode/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0205-isomorphic-strings](https://github.com/jineoni/leetcode/tree/main/0205-isomorphic-strings/) | Easy |
@@ -129,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0074-search-a-2d-matrix](https://github.com/jineoni/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0075-sort-colors](https://github.com/jineoni/leetcode/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/jineoni/leetcode/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/jineoni/leetcode/tree/main/0079-word-search/) | Medium |
 | [0088-merge-sorted-array](https://github.com/jineoni/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/jineoni/leetcode/tree/main/0090-subsets-ii/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/jineoni/leetcode/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
@@ -344,6 +346,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0036-valid-sudoku](https://github.com/jineoni/leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0059-spiral-matrix-ii](https://github.com/jineoni/leetcode/tree/main/0059-spiral-matrix-ii/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/jineoni/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0079-word-search](https://github.com/jineoni/leetcode/tree/main/0079-word-search/) | Medium |
 | [0200-number-of-islands](https://github.com/jineoni/leetcode/tree/main/0200-number-of-islands/) | Medium |
 | [0289-game-of-life](https://github.com/jineoni/leetcode/tree/main/0289-game-of-life/) | Medium |
 | [0498-diagonal-traverse](https://github.com/jineoni/leetcode/tree/main/0498-diagonal-traverse/) | Medium |
@@ -475,6 +478,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/jineoni/leetcode/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/jineoni/leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/jineoni/leetcode/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/jineoni/leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
@@ -707,6 +711,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0046-permutations](https://github.com/jineoni/leetcode/tree/main/0046-permutations/) | Medium |
 | [0077-combinations](https://github.com/jineoni/leetcode/tree/main/0077-combinations/) | Medium |
 | [0078-subsets](https://github.com/jineoni/leetcode/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/jineoni/leetcode/tree/main/0079-word-search/) | Medium |
 | [0090-subsets-ii](https://github.com/jineoni/leetcode/tree/main/0090-subsets-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/jineoni/leetcode/tree/main/0257-binary-tree-paths/) | Easy |
 ## Binary Lifting
