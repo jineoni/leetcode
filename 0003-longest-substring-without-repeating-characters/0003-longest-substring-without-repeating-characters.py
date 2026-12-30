@@ -3,7 +3,6 @@ class Solution:
         maxLength = 0
         subset = set()
         left = 0
-        length = 0
 
         for right in range(len(s)):
             while s[right] in subset:
