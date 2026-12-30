@@ -1,28 +1,27 @@
 class Solution:
-    def dfs(self, grid, x, y):
-        m = len(grid)
-        n = len(grid[0])
-
-        if 0 > x or 0 > y or x >= m or y >= n or grid[x][y] == "0":
-            return 
-        
-        grid[x][y] = "0"
-
-        self.dfs(grid, x-1, y)
-        self.dfs(grid, x+1, y)
-        self.dfs(grid, x, y-1)
-        self.dfs(grid, x, y+1)
-
     def numIslands(self, grid: List[List[str]]) -> int:
         m = len(grid)
         n = len(grid[0])
-
+        
+        visited = [0] * (m*n)
         cnt = 0
+
+        dr = (1, 0, -1, 0)
+        dc = (0, 1, 0, -1)
+
+        def dfs(r, c):
+            visited[n*r + c] = 1
+            grid[r][c] = 0
+            for i in range(4):
+                nr = r + dr[i]
+                nc = c + dc[i]
+                if 0<=nr<m and 0<=nc<n and grid[nr][nc] == '1':
+                    dfs(nr, nc)
 
         for i in range(m):
             for j in range(n):
-                if grid[i][j] == "1":
+                if grid[i][j] == '1' and not visited[i*n + j]:
                     cnt += 1
-                    self.dfs(grid, i, j)
+                    dfs(i, j)
 
-        return cnt      
+        return cnt
